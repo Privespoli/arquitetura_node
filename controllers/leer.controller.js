@@ -13,7 +13,7 @@
 //   - ".." sube un nivel (salimos de la carpeta "controllers")
 //   - luego entramos a "services" y accedemos al archivo "leer.service.js"
 // El servicio es quien contiene la lógica real: consultar la base de datos.
-import { leerService } from '../services/leer.services'
+import { leerService } from '../services/leer.services.js'
 
 // "export" hace que esta función sea importable desde otros archivos.
 // En index.js la importamos con: import { leerController } from './controllers/leer.controller.js'

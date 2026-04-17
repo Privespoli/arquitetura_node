@@ -12,6 +12,8 @@
 // La usamos aquí para acceder a Schema y model, en lugar de importar mongoose
 // directamente, para asegurarnos de que siempre trabajamos sobre la misma
 // conexión que ya está establecida.
+import { db } from "../config/db.js"
+
 // "export" permite que otros archivos importen esta función.
 // "async" es necesario porque dentro usamos "await" al obtener el modelo.
 // La función no recibe parámetros: su trabajo es simplemente preparar
